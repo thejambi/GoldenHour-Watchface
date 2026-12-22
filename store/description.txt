@@ -1,0 +1,11 @@
+A clock wound around the golden spiral.
+
+The dial is a real golden rectangle, divided square by square, with the hours set along the spiral that runs through it. The hands stretch and shrink to follow the curve: longest at 12, shorter with every hour, then back out to full length at the top. A shaded wedge sweeps around behind the second hand as each minute is spent.
+
+* Second hand every second, every 5 seconds, for 30 seconds after a wrist shake, or off. When it is hidden, the wedge follows the minute hand.
+* Five color themes: Blueprint, Midnight, Oxblood, Paper and Golden
+* Light or dark background on black-and-white watches
+* Optional weekday and date
+* Drawn separately for every screen, with the spiral fitted to the circle on round watches
+
+No accounts, no location, no data collected.

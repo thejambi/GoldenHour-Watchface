@@ -1,0 +1,128 @@
+{
+  "name": "golden-hour",
+  "author": "thejambi",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-watchface"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Golden Hour",
+    "uuid": "70f9261d-2519-48af-a509-389e558009e5",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery",
+      "flint",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "capabilities": [
+      "configurable"
+    ],
+    "messageKeys": [
+      "Seconds",
+      "Theme",
+      "ShowDate",
+      "LightGround"
+    ],
+    "resources": {
+      "media": [
+        {
+          "menuIcon": true,
+          "type": "bitmap",
+          "name": "IMAGE_MENU_ICON",
+          "file": "images/menu_icon.png"
+        },
+        {
+          "type": "raw",
+          "name": "DIAL",
+          "file": "data/dial_emery.bin",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "raw",
+          "name": "DATE",
+          "file": "data/date_emery.bin",
+          "targetPlatforms": [
+            "emery"
+          ]
+        },
+        {
+          "type": "raw",
+          "name": "DIAL",
+          "file": "data/dial_basalt.bin",
+          "targetPlatforms": [
+            "basalt"
+          ]
+        },
+        {
+          "type": "raw",
+          "name": "DATE",
+          "file": "data/date_basalt.bin",
+          "targetPlatforms": [
+            "basalt"
+          ]
+        },
+        {
+          "type": "raw",
+          "name": "DIAL",
+          "file": "data/dial_mono.bin",
+          "targetPlatforms": [
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "raw",
+          "name": "DATE",
+          "file": "data/date_mono.bin",
+          "targetPlatforms": [
+            "diorite",
+            "flint"
+          ]
+        },
+        {
+          "type": "raw",
+          "name": "DIAL",
+          "file": "data/dial_chalk.bin",
+          "targetPlatforms": [
+            "chalk"
+          ]
+        },
+        {
+          "type": "raw",
+          "name": "DATE",
+          "file": "data/date_chalk.bin",
+          "targetPlatforms": [
+            "chalk"
+          ]
+        },
+        {
+          "type": "raw",
+          "name": "DIAL",
+          "file": "data/dial_gabbro.bin",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        },
+        {
+          "type": "raw",
+          "name": "DATE",
+          "file": "data/date_gabbro.bin",
+          "targetPlatforms": [
+            "gabbro"
+          ]
+        }
+      ]
+    }
+  }
+}
